@@ -5,14 +5,14 @@
 
 ### Software Engineering Student | Flutter Developer
 
-Building practical mobile applications with modern technologies.
+Building practical mobile applications and exploring modern software technologies.
 
 <p>
   <a href="https://github.com/SaadNafees007">
-    <img src="https://img.shields.io/badge/GitHub-SaadNafees007-181717?style=flat&logo=github" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/saadnafees007">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
@@ -22,15 +22,15 @@ Building practical mobile applications with modern technologies.
 
 ## About Me
 
-I'm a Software Engineering student at COMSATS University Islamabad with an interest in mobile application development, software engineering, and emerging technologies.
+I'm a Software Engineering student at COMSATS University Islamabad, passionate about building applications and exploring modern software technologies.
 
-I enjoy building practical applications, exploring new technologies, and improving my development skills through hands-on projects.
+I enjoy developing practical solutions, learning new technologies, and applying software engineering principles through hands-on projects.
 
 - 🎓 Software Engineering student at COMSATS University Islamabad
 - 📱 Focused on Flutter and Mobile Application Development
 - 🔥 Working with Firebase and modern application architectures
 - 💻 Experienced with Java, Dart, Python, and C++
-- 🚀 Interested in building scalable and user-focused applications
+- 🚀 Building applications that solve real-world problems
 
 ---
 
@@ -38,29 +38,21 @@ I enjoy building practical applications, exploring new technologies, and improvi
 
 <div align="center">
 
-### Programming Languages
+**Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,dart,python,cpp" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,dart,python,cpp" />
 
-### Frameworks & Development
+**Frameworks & Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter" />
-</p>
+<img src="https://skillicons.dev/icons?i=flutter" />
 
-### Backend & Databases
+**Backend & Databases**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=firebase,sqlite" />
-</p>
+<img src="https://skillicons.dev/icons?i=firebase,sqlite" />
 
-### Tools
+**Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
 
 </div>
 
@@ -68,39 +60,43 @@ I enjoy building practical applications, exploring new technologies, and improvi
 
 ## Featured Projects
 
-### COMSATS Lost & Found
+### 1. Campus Navigator
 
-A Flutter-based campus Lost & Found application built with Firebase, featuring user authentication, item reporting, search, and a feature-based architecture.
+A Flutter-based campus navigation app that helps students and visitors explore campus facilities, search locations, and navigate with ease, featuring real-time Firebase integration and admin-managed campus information.
 
-**Technologies:** Flutter · Dart · Firebase Authentication · Cloud Firestore · Riverpod · GoRouter
+**Technologies:** Flutter · Dart · Firebase · Riverpod · GoRouter · Flutter Map · Geolocator
 
-<a href="https://github.com/SaadNafees007/comsats-lost-found">
-  View Repository →
-</a>
+[View Repository →](https://github.com/SaadNafees007/campus-navigator)
 
 ---
 
-### TeamUp-Flutter
+### 2. COMSATS Lost & Found
+
+A production-ready Lost & Found mobile application for COMSATS University built with Flutter and Firebase.
+
+**Technologies:** Flutter · Dart · Firebase Authentication · Cloud Firestore · Riverpod · GoRouter
+
+[View Repository →](https://github.com/SaadNafees007/comsats-lost-found)
+
+---
+
+### 3. TeamUp-Flutter
 
 A Flutter-based team collaboration app for discovering teammates, matching skills, managing projects, and organizing tasks.
 
 **Technologies:** Flutter · Dart · Riverpod · Hive · GoRouter
 
-<a href="https://github.com/SaadNafees007/TeamUp-Flutter">
-  View Repository →
-</a>
+[View Repository →](https://github.com/SaadNafees007/TeamUp-Flutter)
 
 ---
 
-### Campus Voice
+### 4. Campus Voice
 
-A campus voice system where students can submit complaints anonymously. Admins can view all complaints, track them, update complaint status, and resolve complaints.
+A campus voice system where students can submit complaints anonymously. Admins can view all complaints, Track them, Update complaint status, Resolve complaints. Students can Register/Login, Submit complaints, Track complaint progress.
 
 **Technologies:** Flutter · Dart · Firebase · SQLite
 
-<a href="https://github.com/SaadNafees007/campus-voice">
-  View Repository →
-</a>
+[View Repository →](https://github.com/SaadNafees007/campus-voice)
 
 ---
 
@@ -108,9 +104,9 @@ A campus voice system where students can submit complaints anonymously. Admins c
 
 - Mobile Application Development
 - Flutter & Dart
-- Software Engineering
 - Firebase & Backend Integration
-- Application Architecture
+- Software Architecture
+- Database Management
 - Artificial Intelligence & Emerging Technologies
 
 ---
@@ -120,11 +116,11 @@ A campus voice system where students can submit complaints anonymously. Admins c
 <div align="center">
 
 <a href="https://github.com/SaadNafees007">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github" />
 </a>
 
 <a href="https://www.linkedin.com/in/saadnafees007">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
 </a>
 
 </div>
