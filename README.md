@@ -92,11 +92,12 @@ A Flutter-based team collaboration app for discovering teammates, matching skill
 
 ### 4. Campus Voice
 
-A campus voice system where students can submit complaints anonymously. Admins can view all complaints, Track them, Update complaint status, Resolve complaints. Students can Register/Login, Submit complaints, Track complaint progress.
+An anonymous university complaint management system that enables students to submit complaints, track their progress, and communicate concerns while administrators review submissions, manage complaint statuses, and oversee resolutions.
 
 **Technologies:** Flutter · Dart · Firebase · SQLite
 
 [View Repository →](https://github.com/SaadNafees007/campus-voice)
+
 
 ---
 
