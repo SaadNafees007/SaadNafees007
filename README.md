@@ -2,7 +2,6 @@
 <div align="center">
 
 # Saad Nafees
-
 ### Software Engineering Student | Flutter Developer
 
 Building practical mobile applications and exploring modern software technologies.
@@ -98,6 +97,29 @@ An anonymous university complaint management system that enables students to sub
 
 [View Repository →](https://github.com/SaadNafees007/campus-voice)
 
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake.svg"
+  />
+  <img
+    alt="GitHub Contribution Snake Animation"
+    src="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake.svg"
+    width="100%"
+  />
+</picture>
+
+</div>
 
 ---
 
