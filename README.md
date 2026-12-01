@@ -99,30 +99,6 @@ An anonymous university complaint management system that enables students to sub
 
 ---
 
-## Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake.svg"
-  />
-  <img
-    alt="GitHub Contribution Snake Animation"
-    src="https://raw.githubusercontent.com/SaadNafees007/SaadNafees007/output/github-snake.svg"
-    width="100%"
-  />
-</picture>
-
-</div>
-
----
-
 ## Areas of Interest
 
 - Mobile Application Development
